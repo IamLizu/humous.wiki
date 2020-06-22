@@ -1,4 +1,3 @@
-### How to use [`humous`](https://humous.iamlizu.com/)
 Hello there! You have been floating around and wondering how this works, well, follow along!
 
 ##### First Things First
